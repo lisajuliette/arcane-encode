@@ -19,9 +19,16 @@ export function Wordmark({
         className,
       )}
     >
-      <span aria-hidden className="text-[26px] max-lg:text-[22px]">
-        Æ
-      </span>
+      {/* SVG mark is dark-on-light; invert to ink on the black surface. */}
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src="/images/AE.svg"
+        alt=""
+        aria-hidden
+        width={47}
+        height={26}
+        className="h-[26px] w-auto max-lg:h-[22px] brightness-0 invert"
+      />
       <span className="text-[20px] max-lg:text-[18px]">arcane encode</span>
     </a>
   );

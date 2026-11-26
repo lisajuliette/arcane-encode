@@ -26,7 +26,7 @@ function Portrait({ member }: { member: Member }) {
 
   if (member.ascii) {
     return (
-      <div className="absolute inset-0 flex items-center justify-center px-2 pt-6 pb-2 lg:px-3 lg:pt-7 lg:pb-3">
+      <div className="absolute inset-0 flex items-center justify-center p-3 lg:p-4">
         <AsciiPortrait art={getAsciiPortrait(member.ascii)} name={member.name} />
       </div>
     );
@@ -58,8 +58,8 @@ export function TeamCard({ member, badge }: TeamCardProps) {
         </Text>
       </div>
 
-      {/* Mobile horizontal row */}
-      <div className="grid grid-cols-[96px_1fr] gap-4 border-t border-line py-4 lg:hidden">
+      {/* Mobile: equal split — portrait | info */}
+      <div className="grid grid-cols-2 gap-4 border-t border-line py-4 lg:hidden">
         <div
           className={
             member.ascii

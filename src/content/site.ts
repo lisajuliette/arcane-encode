@@ -6,13 +6,14 @@
 
 export const site = {
   name: "Arcane Encode",
+  legalName: "Arcane Encode B.V.",
   wordmark: "arcane encode",
   mark: "Æ",
   description:
     "Arcane Encode is an independent software studio of three engineers and co-owners, building our own products. First up: Stepcraft.",
-  url: "[https://yourdomain]",
-  email: "[hello@yourdomain]",
-  kvk: "KVK [number]",
+  url: "https://www.arcane-encode.com",
+  email: "hello@arcane-encode.com",
+  kvk: "KVK 42230971",
   country: "The Netherlands",
   countryShort: "NL",
   year: 2026,
@@ -157,8 +158,13 @@ export const site = {
   },
 
   footer: {
-    legal: ["© 2026 Arcane Encode", "KVK [number]", "The Netherlands", "Privacy"],
-    legalShort: ["© 2026", "KVK [number]", "NL"],
+    legal: [
+      "© 2026 Arcane Encode B.V.",
+      "KVK 42230971",
+      "The Netherlands",
+      "Privacy",
+    ],
+    legalShort: ["© 2026", "KVK 42230971", "NL"],
     privacyHref: "/privacy",
   },
 } as const;

@@ -1,8 +1,10 @@
 import type { MetadataRoute } from "next";
+import { site } from "@/content/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  const base = site.url.replace(/\/$/, "");
   return [
-    { url: "https://arcaneencode.example/", lastModified: new Date() },
-    { url: "https://arcaneencode.example/privacy", lastModified: new Date() },
+    { url: `${base}/`, lastModified: new Date() },
+    { url: `${base}/privacy`, lastModified: new Date() },
   ];
 }
